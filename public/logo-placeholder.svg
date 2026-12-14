@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Logo placeholder Universidad de Mendoza Intercambistas">
+  <rect width="64" height="64" rx="14" fill="#C8431A" />
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="#FAF8F4" stroke-opacity="0.35" stroke-width="1.5" />
+  <path d="M16 19V34C16 41.732 22.268 48 30 48H34C41.732 48 48 41.732 48 34V19H41.5V34C41.5 38.1421 38.1421 41.5 34 41.5H30C25.8579 41.5 22.5 38.1421 22.5 34V19H16Z" fill="#FAF8F4" />
+  <circle cx="32" cy="23" r="5" fill="#D48A12" stroke="#FAF8F4" stroke-width="1.5" />
+</svg>

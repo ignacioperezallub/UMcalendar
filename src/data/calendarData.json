@@ -1,0 +1,1198 @@
+{
+  "meta": {
+    "semester": {
+      "es": "Primer Semestre 2027 (Marzo – Agosto)",
+      "en": "First Semester 2027 (March – August)"
+    },
+    "lastUpdated": "2026-12-13",
+    "readOnlyNotice": {
+      "es": "Vista pública de solo lectura",
+      "en": "Public read-only view"
+    },
+    "disclaimer": {
+      "es": "Las fechas de mesas de exámenes, llamados y actividades son aproximadas y provienen del cronograma preliminar 2027. Verificá siempre las fechas definitivas publicadas por tu facultad o por la Oficina de Intercambistas.",
+      "en": "Exam board dates, call windows, and exchange activities are approximate based on the preliminary 2027 schedule. Always confirm final dates published by your faculty or the Exchange Office."
+    },
+    "year": 2027,
+    "months": [3, 4, 5, 6, 7, 8]
+  },
+  "faculties": [
+    {
+      "id": "fcjs",
+      "shortName": "FCJS",
+      "name": {
+        "es": "Facultad de Ciencias Jurídicas y Sociales",
+        "en": "School of Law & Social Sciences"
+      },
+      "events": [
+        {
+          "id": "fcjs-mesas-mar",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de Exámenes Marzo",
+            "en": "March Exam Boards"
+          },
+          "callLabel": {
+            "es": "Turno Marzo",
+            "en": "March Session"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-12",
+          "tentative": true
+        },
+        {
+          "id": "fcjs-clases-inicio",
+          "category": "clases",
+          "title": {
+            "es": "Inicio de clases 1er semestre",
+            "en": "1st Semester Classes Begin"
+          },
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-15",
+          "tentative": false
+        },
+        {
+          "id": "fcjs-mesas-may",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de Exámenes Mayo",
+            "en": "May Exam Boards"
+          },
+          "callLabel": {
+            "es": "Turno Mayo",
+            "en": "May Session"
+          },
+          "startDate": "2027-05-24",
+          "endDate": "2027-05-28",
+          "tentative": true,
+          "note": {
+            "es": "El 25 de mayo es feriado nacional (sin mesas ese día).",
+            "en": "May 25 is a national holiday (no exams held that day)."
+          }
+        },
+        {
+          "id": "fcjs-clases-fin",
+          "category": "clases",
+          "title": {
+            "es": "Fin de clases 1er semestre",
+            "en": "1st Semester Classes End"
+          },
+          "startDate": "2027-06-04",
+          "endDate": "2027-06-04",
+          "tentative": false
+        },
+        {
+          "id": "fcjs-mesas-jul",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de Exámenes Julio",
+            "en": "July Exam Boards"
+          },
+          "callLabel": {
+            "es": "Turno Junio / Julio",
+            "en": "June / July Session"
+          },
+          "startDate": "2027-06-28",
+          "endDate": "2027-07-02",
+          "tentative": true
+        },
+        {
+          "id": "fcjs-mesas-ago",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de Exámenes Agosto",
+            "en": "August Exam Boards"
+          },
+          "callLabel": {
+            "es": "Turno Agosto",
+            "en": "August Session"
+          },
+          "startDate": "2027-08-02",
+          "endDate": "2027-08-06",
+          "tentative": true
+        }
+      ]
+    },
+    {
+      "id": "faud-arq",
+      "shortName": "FAUD · Arq.",
+      "name": {
+        "es": "Facultad de Arquitectura, Urbanismo y Diseño",
+        "en": "School of Architecture, Urbanism & Design"
+      },
+      "track": {
+        "es": "Arquitectura y Urbanismo",
+        "en": "Architecture & Urbanism"
+      },
+      "events": [
+        {
+          "id": "faud-arq-mar-1",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Teórico-prácticas, Urbanismo y Optativas",
+            "en": "Theory-Practice, Urbanism & Electives Exams"
+          },
+          "callLabel": {
+            "es": "Turno Marzo · Bloque 1",
+            "en": "March Session · Block 1"
+          },
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-05",
+          "tentative": true
+        },
+        {
+          "id": "faud-arq-mar-2",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Ambiente, Dibujo y Expresión y Sist. de Representación",
+            "en": "Environment, Drawing & Expression & Representation Systems Exams"
+          },
+          "callLabel": {
+            "es": "Turno Marzo · Bloque 2",
+            "en": "March Session · Block 2"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-12",
+          "tentative": true
+        },
+        {
+          "id": "faud-arq-mar-3",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Arquitectura 1 a 4 | Arquitectura 5 (2º semestre)",
+            "en": "Architecture 1–4 | Architecture 5 (2nd Semester) Exams"
+          },
+          "callLabel": {
+            "es": "Turno Marzo · Bloque 3",
+            "en": "March Session · Block 3"
+          },
+          "startDate": "2027-03-17",
+          "endDate": "2027-03-19",
+          "tentative": true
+        },
+        {
+          "id": "faud-arq-clases-inicio",
+          "category": "clases",
+          "title": {
+            "es": "Inicio Ciclo Lectivo 2027 — 1° Período",
+            "en": "2027 Academic Term Begins — 1st Period"
+          },
+          "startDate": "2027-03-22",
+          "endDate": "2027-03-22",
+          "tentative": false
+        },
+        {
+          "id": "faud-arq-clases-cierre",
+          "category": "clases",
+          "title": {
+            "es": "Cierre Ciclo Lectivo 2027 — 1º Período",
+            "en": "2027 Academic Term Ends — 1st Period"
+          },
+          "startDate": "2027-07-02",
+          "endDate": "2027-07-02",
+          "tentative": false
+        },
+        {
+          "id": "faud-arq-jul-1",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Arquitectura 5 (1° semestre)",
+            "en": "Architecture 5 (1st Semester) Exams"
+          },
+          "callLabel": {
+            "es": "Turno Julio · Bloque 1",
+            "en": "July Session · Block 1"
+          },
+          "startDate": "2027-07-21",
+          "endDate": "2027-07-23",
+          "tentative": true
+        },
+        {
+          "id": "faud-arq-jul-2",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Teórico Práctico, Urbanismo y Optativas",
+            "en": "Theory-Practice, Urbanism & Electives Exams"
+          },
+          "callLabel": {
+            "es": "Turno Julio · Bloque 2",
+            "en": "July Session · Block 2"
+          },
+          "startDate": "2027-07-26",
+          "endDate": "2027-07-30",
+          "tentative": true
+        }
+      ]
+    },
+    {
+      "id": "faud-diseno",
+      "shortName": "FAUD · Diseño",
+      "name": {
+        "es": "Facultad de Arquitectura, Urbanismo y Diseño",
+        "en": "School of Architecture, Urbanism & Design"
+      },
+      "track": {
+        "es": "Diseño",
+        "en": "Design"
+      },
+      "events": [
+        {
+          "id": "faud-dis-mar-1",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de exámenes Marzo (1° semana)",
+            "en": "March Exam Boards (Week 1)"
+          },
+          "callLabel": {
+            "es": "Turno Marzo · Semana 1",
+            "en": "March Session · Week 1"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-12",
+          "tentative": true
+        },
+        {
+          "id": "faud-dis-mar-2",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de exámenes Marzo (2° semana)",
+            "en": "March Exam Boards (Week 2)"
+          },
+          "callLabel": {
+            "es": "Turno Marzo · Semana 2",
+            "en": "March Session · Week 2"
+          },
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-19",
+          "tentative": true
+        },
+        {
+          "id": "faud-dis-clases-inicio",
+          "category": "clases",
+          "title": {
+            "es": "Inicio Ciclo Lectivo 1° Semestre 2027/2028",
+            "en": "1st Semester 2027/2028 Academic Term Begins"
+          },
+          "startDate": "2027-03-28",
+          "endDate": "2027-03-28",
+          "tentative": true,
+          "note": {
+            "es": "Figura el 28 de marzo en el borrador oficial (cae domingo en 2027; confirmar si inicia el lunes 29/03).",
+            "en": "Listed as March 28 in the official draft (falls on a Sunday in 2027; confirm if classes start Monday Mar 29)."
+          }
+        },
+        {
+          "id": "faud-dis-regularidades",
+          "category": "clases",
+          "title": {
+            "es": "Entrega de Regularidades — 1° semestre",
+            "en": "Course Completion (Regularidades) Submission — 1st Semester"
+          },
+          "startDate": "2027-06-21",
+          "endDate": "2027-06-25",
+          "tentative": true,
+          "note": {
+            "es": "El 21/06 es feriado nacional trasladado (Güemes).",
+            "en": "June 21 is an observed national holiday (Güemes)."
+          }
+        },
+        {
+          "id": "faud-dis-clases-cierre",
+          "category": "clases",
+          "title": {
+            "es": "Cierre Ciclo Lectivo 1º período",
+            "en": "1st Period Academic Term Ends"
+          },
+          "startDate": "2027-07-02",
+          "endDate": "2027-07-02",
+          "tentative": false
+        },
+        {
+          "id": "faud-dis-jul-1",
+          "category": "mesas",
+          "title": {
+            "es": "Mesa de exámenes Julio (1° semana)",
+            "en": "July Exam Board (Week 1)"
+          },
+          "callLabel": {
+            "es": "Turno Julio · Semana 1",
+            "en": "July Session · Week 1"
+          },
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-23",
+          "tentative": true
+        },
+        {
+          "id": "faud-dis-jul-2",
+          "category": "mesas",
+          "title": {
+            "es": "Mesa de exámenes Julio (2° semana)",
+            "en": "July Exam Board (Week 2)"
+          },
+          "callLabel": {
+            "es": "Turno Julio · Semana 2",
+            "en": "July Session · Week 2"
+          },
+          "startDate": "2027-07-26",
+          "endDate": "2027-07-30",
+          "tentative": true
+        },
+        {
+          "id": "faud-dis-ago-taller",
+          "category": "mesas",
+          "title": {
+            "es": "Mesa de exámenes Agosto (sólo taller)",
+            "en": "August Exam Board (Studio / Taller Only)"
+          },
+          "callLabel": {
+            "es": "Turno Agosto · Sólo Taller",
+            "en": "August Session · Studio Only"
+          },
+          "startDate": "2027-08-09",
+          "endDate": "2027-08-13",
+          "tentative": true
+        }
+      ]
+    },
+    {
+      "id": "fi",
+      "shortName": "Ingeniería",
+      "name": {
+        "es": "Facultad de Ingeniería",
+        "en": "School of Engineering"
+      },
+      "events": [
+        {
+          "id": "fi-mesas-mar-1",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Turno Febrero-Marzo (1° bloque)",
+            "en": "February–March Exam Session (Block 1)"
+          },
+          "callLabel": {
+            "es": "Turno Feb–Mar · Bloque 1",
+            "en": "Feb–Mar Session · Block 1"
+          },
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-03",
+          "tentative": true
+        },
+        {
+          "id": "fi-mesas-mar-2",
+          "category": "mesas",
+          "title": {
+            "es": "Exámenes Turno Febrero-Marzo (2° bloque)",
+            "en": "February–March Exam Session (Block 2)"
+          },
+          "callLabel": {
+            "es": "Turno Feb–Mar · Bloque 2",
+            "en": "Feb–Mar Session · Block 2"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-09",
+          "tentative": true
+        },
+        {
+          "id": "fi-clases-2a5",
+          "category": "clases",
+          "title": {
+            "es": "Inicio clases 2º a 5º año",
+            "en": "Classes Begin (2nd to 5th Year)"
+          },
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-15",
+          "tentative": false
+        },
+        {
+          "id": "fi-clases-1ro",
+          "category": "clases",
+          "title": {
+            "es": "Inicio clases 1º año",
+            "en": "Classes Begin (1st Year)"
+          },
+          "startDate": "2027-03-22",
+          "endDate": "2027-03-22",
+          "tentative": false
+        },
+        {
+          "id": "fi-mesas-may",
+          "category": "mesas",
+          "title": {
+            "es": "Mesas de exámenes especiales Mayo",
+            "en": "May Special Exam Boards"
+          },
+          "callLabel": {
+            "es": "Mesas Especiales Mayo",
+            "en": "May Special Boards"
+          },
+          "startDate": "2027-05-17",
+          "endDate": "2027-05-21",
+          "tentative": true
+        },
+        {
+          "id": "fi-recuperaciones",
+          "category": "clases",
+          "title": {
+            "es": "Recuperaciones – Firma regularidades – Promociones",
+            "en": "Make-up Exams, Regularidades & Course Promotions"
+          },
+          "startDate": "2027-06-14",
+          "endDate": "2027-06-18",
+          "tentative": true
+        },
+        {
+          "id": "fi-clases-fin",
+          "category": "clases",
+          "title": {
+            "es": "Finaliza 1º Término lectivo",
+            "en": "1st Academic Term Ends"
+          },
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-18",
+          "tentative": false
+        },
+        {
+          "id": "fi-mesas-jul-1",
+          "category": "mesas",
+          "title": {
+            "es": "Primer llamado a exámenes Turno Julio-Agosto",
+            "en": "First Call — July–August Exam Session"
+          },
+          "callLabel": {
+            "es": "1° Llamado · Turno Jul–Ago",
+            "en": "1st Call · Jul–Aug Session"
+          },
+          "startDate": "2027-06-28",
+          "endDate": "2027-07-02",
+          "tentative": true
+        },
+        {
+          "id": "fi-mesas-jul-2",
+          "category": "mesas",
+          "title": {
+            "es": "Segundo llamado a exámenes Turno Julio-Agosto",
+            "en": "Second Call — July–August Exam Session"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Jul–Ago",
+            "en": "2nd Call · Jul–Aug Session"
+          },
+          "startDate": "2027-07-26",
+          "endDate": "2027-07-30",
+          "tentative": true
+        }
+      ]
+    },
+    {
+      "id": "fcs",
+      "shortName": "Salud",
+      "name": {
+        "es": "Facultad de Ciencias de la Salud",
+        "en": "School of Health Sciences"
+      },
+      "events": [
+        {
+          "id": "fcs-mesas-mar-1",
+          "category": "mesas",
+          "title": {
+            "es": "Segundo llamado — Turno de exámenes \"Marzo 2027\" (1° semana)",
+            "en": "Second Call — \"March 2027\" Exam Session (Week 1)"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Marzo",
+            "en": "2nd Call · March Session"
+          },
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-05",
+          "tentative": true
+        },
+        {
+          "id": "fcs-mesas-mar-2",
+          "category": "mesas",
+          "title": {
+            "es": "Segundo llamado — Turno de exámenes \"Marzo 2027\" (2° semana)",
+            "en": "Second Call — \"March 2027\" Exam Session (Week 2)"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Marzo",
+            "en": "2nd Call · March Session"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-12",
+          "tentative": true
+        },
+        {
+          "id": "fcs-clases-general",
+          "category": "clases",
+          "title": {
+            "es": "Inician clases 1er período lectivo 2027 (excepto 1° año)",
+            "en": "1st Academic Period Classes Begin (Except 1st Year)"
+          },
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-15",
+          "tentative": false
+        },
+        {
+          "id": "fcs-clases-1ro",
+          "category": "clases",
+          "title": {
+            "es": "Inician clases alumnos de 1° año de todas las carreras",
+            "en": "Classes Begin for 1st-Year Students (All Majors)"
+          },
+          "startDate": "2027-03-22",
+          "endDate": "2027-03-22",
+          "tentative": false
+        },
+        {
+          "id": "fcs-mesas-may",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes \"Mayo 2027\"",
+            "en": "\"May 2027\" Exam Session"
+          },
+          "callLabel": {
+            "es": "Turno Mayo",
+            "en": "May Session"
+          },
+          "startDate": "2027-05-17",
+          "endDate": "2027-05-21",
+          "tentative": true
+        },
+        {
+          "id": "fcs-clases-fin",
+          "category": "clases",
+          "title": {
+            "es": "Finalizan clases del primer período lectivo",
+            "en": "1st Academic Period Classes End"
+          },
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-18",
+          "tentative": false
+        },
+        {
+          "id": "fcs-mesas-junjul-1",
+          "category": "mesas",
+          "title": {
+            "es": "Primer llamado — Turno \"Junio - Julio 2027\" (1° semana)",
+            "en": "First Call — \"June – July 2027\" Exam Session (Week 1)"
+          },
+          "callLabel": {
+            "es": "1° Llamado · Turno Jun–Jul",
+            "en": "1st Call · Jun–Jul Session"
+          },
+          "startDate": "2027-06-21",
+          "endDate": "2027-06-25",
+          "tentative": true,
+          "note": {
+            "es": "El 21/06 figura feriado nacional trasladado (Güemes).",
+            "en": "June 21 is an observed national holiday (Güemes)."
+          }
+        },
+        {
+          "id": "fcs-mesas-junjul-2",
+          "category": "mesas",
+          "title": {
+            "es": "Primer llamado — Turno \"Junio - Julio 2027\" (2° semana)",
+            "en": "First Call — \"June – July 2027\" Exam Session (Week 2)"
+          },
+          "callLabel": {
+            "es": "1° Llamado · Turno Jun–Jul",
+            "en": "1st Call · Jun–Jul Session"
+          },
+          "startDate": "2027-06-28",
+          "endDate": "2027-07-02",
+          "tentative": true
+        },
+        {
+          "id": "fcs-mesas-julago-1",
+          "category": "mesas",
+          "title": {
+            "es": "Segundo llamado — Turno \"Julio - Agosto 2027\" (1° semana)",
+            "en": "Second Call — \"July – August 2027\" Exam Session (Week 1)"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Jul–Ago",
+            "en": "2nd Call · Jul–Ago Session"
+          },
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-23",
+          "tentative": true
+        },
+        {
+          "id": "fcs-mesas-julago-2",
+          "category": "mesas",
+          "title": {
+            "es": "Segundo llamado — Turno \"Julio - Agosto 2027\" (2° semana)",
+            "en": "Second Call — \"July – August 2027\" Exam Session (Week 2)"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Jul–Ago",
+            "en": "2nd Call · Jul–Ago Session"
+          },
+          "startDate": "2027-07-26",
+          "endDate": "2027-07-30",
+          "tentative": true
+        }
+      ]
+    },
+    {
+      "id": "fce",
+      "shortName": "Económicas",
+      "name": {
+        "es": "Facultad de Ciencias Económicas",
+        "en": "School of Economic Sciences"
+      },
+      "events": [
+        {
+          "id": "fce-mesas-mar",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes de Marzo",
+            "en": "March Exam Session"
+          },
+          "callLabel": {
+            "es": "Turno Marzo",
+            "en": "March Session"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-12",
+          "tentative": true
+        },
+        {
+          "id": "fce-clases-inicio",
+          "category": "clases",
+          "title": {
+            "es": "Inicio del dictado de clases del primer semestre",
+            "en": "1st Semester Classes Begin"
+          },
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-15",
+          "tentative": false
+        },
+        {
+          "id": "fce-mesas-may",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes de Mayo (con suspensión de clases)",
+            "en": "May Exam Session (Classes Suspended)"
+          },
+          "callLabel": {
+            "es": "Turno Mayo",
+            "en": "May Session"
+          },
+          "startDate": "2027-05-10",
+          "endDate": "2027-05-14",
+          "tentative": true,
+          "note": {
+            "es": "Con suspensión de clases. El 13/05 es el Día de la Universidad de Mendoza.",
+            "en": "Classes suspended. May 13 is Universidad de Mendoza Day."
+          }
+        },
+        {
+          "id": "fce-clases-fin",
+          "category": "clases",
+          "title": {
+            "es": "Fin del dictado de clases del primer semestre",
+            "en": "1st Semester Classes End"
+          },
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-18",
+          "tentative": false
+        },
+        {
+          "id": "fce-mesas-jul",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes de Julio",
+            "en": "July Exam Session"
+          },
+          "callLabel": {
+            "es": "Turno Julio",
+            "en": "July Session"
+          },
+          "startDate": "2027-06-28",
+          "endDate": "2027-07-02",
+          "tentative": true
+        },
+        {
+          "id": "fce-mesas-ago",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes de Agosto",
+            "en": "August Exam Session"
+          },
+          "callLabel": {
+            "es": "Turno Agosto (fechas en julio)",
+            "en": "August Session (held in late July)"
+          },
+          "startDate": "2027-07-26",
+          "endDate": "2027-07-30",
+          "tentative": true,
+          "note": {
+            "es": "Publicado en la tabla oficial como Turno de exámenes de Agosto del 26 al 30 de julio.",
+            "en": "Listed in the official schedule as the August Exam Session taking place July 26–30."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fcm",
+      "shortName": "Médicas",
+      "name": {
+        "es": "Facultad de Ciencias Médicas",
+        "en": "School of Medical Sciences"
+      },
+      "events": [
+        {
+          "id": "fcm-clases-inicio",
+          "category": "clases",
+          "title": {
+            "es": "Inicio clases primer período",
+            "en": "1st Period Classes Begin"
+          },
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-08",
+          "tentative": false
+        },
+        {
+          "id": "fcm-pfo-abr",
+          "category": "clases",
+          "title": {
+            "es": "Inicio PFO Abril",
+            "en": "April PFO (Clinical Practice) Begins"
+          },
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-01",
+          "tentative": true,
+          "note": {
+            "es": "Fecha estimada según cronograma preliminar.",
+            "en": "Estimated date per preliminary schedule."
+          }
+        },
+        {
+          "id": "fcm-mesas-may",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes Mayo",
+            "en": "May Exam Session"
+          },
+          "callLabel": {
+            "es": "Turno Mayo",
+            "en": "May Session"
+          },
+          "startDate": "2027-05-17",
+          "endDate": "2027-05-21",
+          "tentative": true
+        },
+        {
+          "id": "fcm-pfo-jun",
+          "category": "clases",
+          "title": {
+            "es": "Inicio PFO Junio",
+            "en": "June PFO (Clinical Practice) Begins"
+          },
+          "startDate": "2027-06-02",
+          "endDate": "2027-06-02",
+          "tentative": true,
+          "note": {
+            "es": "Fecha estimada según cronograma preliminar.",
+            "en": "Estimated date per preliminary schedule."
+          }
+        },
+        {
+          "id": "fcm-clases-fin",
+          "category": "clases",
+          "title": {
+            "es": "Finalizan clases del primer período lectivo",
+            "en": "1st Academic Period Classes End"
+          },
+          "startDate": "2027-06-18",
+          "endDate": "2027-06-18",
+          "tentative": false
+        },
+        {
+          "id": "fcm-mesas-julago-1a",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes Julio-Agosto · Primer Llamado (1° semana)",
+            "en": "July–August Exam Session · First Call (Week 1)"
+          },
+          "callLabel": {
+            "es": "1° Llamado · Turno Jul–Ago",
+            "en": "1st Call · Jul–Aug Session"
+          },
+          "startDate": "2027-06-21",
+          "endDate": "2027-06-25",
+          "tentative": true,
+          "note": {
+            "es": "El 21/06 figura feriado nacional trasladado (Güemes).",
+            "en": "June 21 is an observed national holiday (Güemes)."
+          }
+        },
+        {
+          "id": "fcm-mesas-julago-1b",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes Julio-Agosto · Primer Llamado (2° semana)",
+            "en": "July–August Exam Session · First Call (Week 2)"
+          },
+          "callLabel": {
+            "es": "1° Llamado · Turno Jul–Ago",
+            "en": "1st Call · Jul–Aug Session"
+          },
+          "startDate": "2027-06-28",
+          "endDate": "2027-07-02",
+          "tentative": true
+        },
+        {
+          "id": "fcm-mesas-julago-2a",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes Julio-Agosto · Segundo Llamado (1° semana)",
+            "en": "July–August Exam Session · Second Call (Week 1)"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Jul–Ago",
+            "en": "2nd Call · Jul–Aug Session"
+          },
+          "startDate": "2027-07-19",
+          "endDate": "2027-07-23",
+          "tentative": true
+        },
+        {
+          "id": "fcm-mesas-julago-2b",
+          "category": "mesas",
+          "title": {
+            "es": "Turno de exámenes Julio-Agosto · Segundo Llamado (2° semana)",
+            "en": "July–August Exam Session · Second Call (Week 2)"
+          },
+          "callLabel": {
+            "es": "2° Llamado · Turno Jul–Ago",
+            "en": "2nd Call · Jul–Aug Session"
+          },
+          "startDate": "2027-07-26",
+          "endDate": "2027-07-30",
+          "tentative": true
+        }
+      ]
+    }
+  ],
+  "holidays": [
+    {
+      "id": "fer-memoria",
+      "date": "2027-03-24",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Día Nacional de la Memoria por la Verdad y la Justicia",
+        "en": "National Day of Remembrance for Truth and Justice"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-jueves-santo",
+      "date": "2027-03-25",
+      "subtype": "no_laborable",
+      "title": {
+        "es": "Jueves Santo",
+        "en": "Maundy Thursday"
+      },
+      "tentative": false,
+      "note": {
+        "es": "Día no laborable / asueto académico.",
+        "en": "Non-working day / university recess."
+      }
+    },
+    {
+      "id": "fer-viernes-santo",
+      "date": "2027-03-26",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Viernes Santo",
+        "en": "Good Friday"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-malvinas",
+      "date": "2027-04-02",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Día del Veterano y de los Caídos en la Guerra de Malvinas",
+        "en": "Day of the Veterans and Fallen of the Malvinas War"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-trabajador",
+      "date": "2027-05-01",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Día del Trabajador",
+        "en": "International Workers' Day"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-dia-um",
+      "date": "2027-05-13",
+      "subtype": "institucional",
+      "title": {
+        "es": "Día de la Universidad de Mendoza",
+        "en": "Universidad de Mendoza Day"
+      },
+      "tentative": false,
+      "note": {
+        "es": "Feriado institucional de la Universidad de Mendoza.",
+        "en": "Universidad de Mendoza institutional holiday."
+      }
+    },
+    {
+      "id": "fer-revolucion-mayo",
+      "date": "2027-05-25",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Día de la Revolución de Mayo",
+        "en": "May Revolution Day"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-belgrano",
+      "date": "2027-06-20",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Paso a la Inmortalidad del General Manuel Belgrano",
+        "en": "Flag Day (Commemoration of Gen. Manuel Belgrano)"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-guemes",
+      "date": "2027-06-21",
+      "subtype": "trasladable",
+      "title": {
+        "es": "Paso a la Inmortalidad del Gral. Don Martín Miguel de Güemes",
+        "en": "Commemoration of Gen. Martín Miguel de Güemes"
+      },
+      "tentative": true,
+      "note": {
+        "es": "Feriado trasladable (fecha original 17/06). Nota: en el diseño preliminar de FCJS aparecía marcado el 17/06.",
+        "en": "Movable holiday (original date June 17). Note: the preliminary FCJS flyer marked June 17."
+      }
+    },
+    {
+      "id": "fer-independencia",
+      "date": "2027-07-09",
+      "subtype": "inamovible",
+      "title": {
+        "es": "Día de la Independencia Argentina",
+        "en": "Argentine Independence Day"
+      },
+      "tentative": false
+    },
+    {
+      "id": "fer-san-martin",
+      "date": "2027-08-16",
+      "subtype": "trasladable",
+      "title": {
+        "es": "Paso a la Inmortalidad del Gral. José de San Martín",
+        "en": "Commemoration of Gen. José de San Martín"
+      },
+      "tentative": false,
+      "note": {
+        "es": "Feriado trasladable (fecha original 17/08).",
+        "en": "Movable holiday (original date August 17)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-reunion-tutores",
+      "date": "2027-03-13",
+      "title": {
+        "es": "Reunión de principio de semestre de tutores",
+        "en": "Start-of-Semester Tutors Meeting"
+      },
+      "description": {
+        "es": "Encuentro inicial de coordinación del equipo de tutores para recibir y acompañar a los estudiantes de intercambio durante el primer semestre.",
+        "en": "Kick-off coordination meeting for peer tutors welcoming and supporting incoming exchange students during the first semester."
+      },
+      "tentative": true
+    },
+    {
+      "id": "act-potrerillos",
+      "date": "2027-03-20",
+      "title": {
+        "es": "Salida a Potrerillos",
+        "en": "Day Trip to Potrerillos"
+      },
+      "description": {
+        "es": "Nos vamos a conocer uno de los paisajes más lindos de Mendoza. Vamos a pasar el día en Potrerillos, rodeados de montañas y naturaleza. Una buena oportunidad para salir un poco de la ciudad, disfrutar del paisaje y compartir una experiencia diferente.",
+        "en": "Let's visit one of Mendoza's most scenic landscapes! We will spend the day in Potrerillos surrounded by mountains and nature—a great opportunity to get out of the city, enjoy the views, and share a memorable experience."
+      },
+      "tentative": true,
+      "dateHint": {
+        "es": "Fecha tentativa: 19 o 20 de marzo",
+        "en": "Tentative date: March 19 or 20"
+      }
+    },
+    {
+      "id": "act-futbol-abr",
+      "date": "2027-04-08",
+      "title": {
+        "es": "Partido de fútbol mixto",
+        "en": "Co-ed Friendly Football Match"
+      },
+      "description": {
+        "es": "¡A armar los equipos! Los invitamos a compartir una tarde de fútbol entre estudiantes de intercambio y tutores. No importa si juegan muy bien o si hace mucho que no tocan una pelota, lo importante es pasarla bien. ¡También pueden venir a alentar!",
+        "en": "Time to build the teams! Join us for an afternoon football match with exchange students and tutors. It doesn't matter whether you play regularly or haven't touched a ball in ages—what matters is having fun. Spectators are welcome too!"
+      },
+      "tentative": true,
+      "dateHint": {
+        "es": "Semana del 5 de abril (día a definir)",
+        "en": "Week of April 5 (exact day TBD)"
+      }
+    },
+    {
+      "id": "act-trekking",
+      "date": "2027-04-24",
+      "title": {
+        "es": "Trekking al Cerro",
+        "en": "Mountain Trekking Excursion"
+      },
+      "description": {
+        "es": "Vamos a realizar una salida grupal para conocer alguno de los cerros emblemáticos de Mendoza (Cerro de la Gloria o Cerro Arco). La idea es disfrutar del aire libre, hacer un poco de actividad física y compartir una linda experiencia. ¡No se olviden de llevar ropa cómoda, calzado adecuado y agua!",
+        "en": "Group hike up one of Mendoza's iconic hills (Cerro de la Gloria or Cerro Arco). Enjoy the outdoors, get active, and connect with fellow exchange students. Don't forget comfortable clothes, proper shoes, and plenty of water!"
+      },
+      "tentative": true,
+      "dateHint": {
+        "es": "Fecha tentativa: 23 o 24 de abril",
+        "en": "Tentative date: April 23 or 24"
+      }
+    },
+    {
+      "id": "act-cena-intercultural",
+      "date": "2027-05-01",
+      "title": {
+        "es": "Cena intercultural",
+        "en": "Intercultural Potluck Dinner"
+      },
+      "description": {
+        "es": "¡Una noche para compartir nuestras culturas! La propuesta es juntarnos a comer y que cada uno pueda compartir un poquito de su país, sus comidas típicas, costumbres y tradiciones. Una oportunidad para conocer otras culturas, probar cosas nuevas y disfrutar de una noche diferente.",
+        "en": "An evening to celebrate our cultures! Everyone brings a bit of home—typical dishes, customs, and traditions—to share food, discover new cultures, and enjoy a special night together."
+      },
+      "tentative": true
+    },
+    {
+      "id": "act-futbol-may",
+      "date": "2027-05-13",
+      "title": {
+        "es": "Partido de fútbol mixto",
+        "en": "Co-ed Friendly Football Match"
+      },
+      "description": {
+        "es": "Segunda edición del encuentro de fútbol mixto entre estudiantes de intercambio y tutores. ¡Vení a jugar o a alentar!",
+        "en": "Second edition of the co-ed football afternoon for exchange students and tutors. Come play or cheer from the sidelines!"
+      },
+      "tentative": true,
+      "dateHint": {
+        "es": "Semana del 10 de mayo (día a definir)",
+        "en": "Week of May 10 (exact day TBD)"
+      }
+    },
+    {
+      "id": "act-25-mayo",
+      "date": "2027-05-29",
+      "title": {
+        "es": "Celebración 25 de Mayo",
+        "en": "May 25 Argentine Cultural Celebration"
+      },
+      "description": {
+        "es": "¡Queremos compartir con ustedes una de las fechas más importantes de nuestra historia! Juntada con algunas de nuestras tradiciones argentinas (evaluando la opción de una peña): música folklórica, baile, comida típica y mucha cultura argentina.",
+        "en": "Join us to experience one of Argentina's most meaningful historical celebrations! A cultural gathering (potentially a traditional peña) featuring folk music, dance, classic dishes, and Argentine traditions."
+      },
+      "tentative": true
+    },
+    {
+      "id": "act-futbol-jun",
+      "date": "2027-06-10",
+      "title": {
+        "es": "Partido de fútbol mixto",
+        "en": "Co-ed Friendly Football Match"
+      },
+      "description": {
+        "es": "Tercer encuentro recreativo de fútbol mixto antes del cierre de cursado. Ideal para despejarse antes de los exámenes finales.",
+        "en": "Third friendly co-ed football match before classes wrap up—a great break ahead of final exam sessions."
+      },
+      "tentative": true,
+      "dateHint": {
+        "es": "Semana del 7 de junio (día a definir)",
+        "en": "Week of June 7 (exact day TBD)"
+      }
+    },
+    {
+      "id": "act-firma-banderas",
+      "date": "2027-06-19",
+      "title": {
+        "es": "Juntada de fin de semestre: Firma de banderas",
+        "en": "End-of-Semester Farewell: Flag Signing"
+      },
+      "description": {
+        "es": "Antes de despedirnos, queremos tener un último encuentro para recordar todo lo que compartimos durante estos meses. Vamos a realizar una firma de banderas para que cada uno pueda llevarse un recuerdo de sus compañeros y de esta experiencia. ¡Una linda manera de cerrar el semestre!",
+        "en": "Before saying goodbye, let's gather one last time to celebrate everything we shared this semester. Bring your flag to be signed by friends and tutors as a keepsake of your time in Mendoza."
+      },
+      "tentative": true,
+      "dateHint": {
+        "es": "Fecha tentativa: 18 o 19 de junio",
+        "en": "Tentative date: June 18 or 19"
+      }
+    }
+  ],
+  "tbdActivities": [
+    {
+      "id": "tbd-bienvenida",
+      "title": {
+        "es": "Juntada de integración post bienvenida institucional",
+        "en": "Post-Orientation Integration Meetup"
+      },
+      "timing": {
+        "es": "Marzo · A definir según el día de la bienvenida",
+        "en": "March · Date depends on official university welcome"
+      },
+      "description": {
+        "es": "Primer encuentro informal con tutores y nuevos estudiantes de intercambio luego de la bienvenida institucional.",
+        "en": "First casual meetup with peer tutors and incoming exchange students right after the official welcome ceremony."
+      }
+    },
+    {
+      "id": "tbd-mateadas",
+      "title": {
+        "es": "Mateadas en el Parque San Martín",
+        "en": "Mate Afternoons at Parque San Martín"
+      },
+      "timing": {
+        "es": "Sin fecha fija · Según disponibilidad",
+        "en": "Flexible dates · Based on group availability"
+      },
+      "description": {
+        "es": "Tardes relajadas al aire libre para probar mate, charlar y practicar idiomas en el parque.",
+        "en": "Relaxed outdoor afternoons to try mate, chat, and practice languages in Mendoza's iconic park."
+      }
+    },
+    {
+      "id": "tbd-juegos",
+      "title": {
+        "es": "Tardes de torneos de juegos de mesa",
+        "en": "Board Game Tournament Afternoons"
+      },
+      "timing": {
+        "es": "Sin fecha fija · Según disponibilidad",
+        "en": "Flexible dates · Based on group availability"
+      },
+      "description": {
+        "es": "Encuentros de juegos de mesa y cartas argentinos e internacionales entre intercambistas y tutores.",
+        "en": "Fun afternoon board and card game tournaments bringing exchange students and local tutors together."
+      }
+    }
+  ]
+}
