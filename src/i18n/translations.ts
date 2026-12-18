@@ -81,6 +81,7 @@ export const HOLIDAY_SUBTYPE_LABELS: Record<HolidaySubtype, Record<Lang, string>
 
 export const UI_TEXT = {
   es: {
+    pageTitle: 'Calendario Académico UM 2027 · Intercambistas',
     brandKicker: 'Universidad de Mendoza · Oficina de Intercambistas',
     brandTitle: 'Calendario Académico 2027',
     selectFacultyLabel: 'Elegí tu facultad',
@@ -110,12 +111,13 @@ export const UI_TEXT = {
     tbdSubtitle: 'Se coordinan durante el semestre según disponibilidad del grupo de intercambio',
     footerUpdated: 'Última actualización de datos:',
     footerEditableHint: 'Datos editables desde src/data/calendarData.json',
-    footerReadOnly: 'Portal informativo de solo lectura · Estudiantes de Intercambio UM',
+    footerReadOnly: 'Portal de Estudiantes de Intercambio · Universidad de Mendoza',
     dateRangeSeparator: 'al',
     shareLinkCopied: 'Enlace copiado',
     copyShareLink: 'Copiar enlace de esta facultad'
   },
   en: {
+    pageTitle: 'UM Academic Calendar 2027 · Exchange Students',
     brandKicker: 'Universidad de Mendoza · Exchange Students Office',
     brandTitle: 'Academic Calendar 2027',
     selectFacultyLabel: 'Choose your school / faculty',
@@ -145,7 +147,7 @@ export const UI_TEXT = {
     tbdSubtitle: 'Scheduled during the semester based on exchange student availability',
     footerUpdated: 'Data last updated:',
     footerEditableHint: 'Editable source: src/data/calendarData.json',
-    footerReadOnly: 'Read-only informational portal · UM Exchange Students',
+    footerReadOnly: 'Exchange Students Portal · Universidad de Mendoza',
     dateRangeSeparator: 'to',
     shareLinkCopied: 'Link copied',
     copyShareLink: 'Copy link to this school'

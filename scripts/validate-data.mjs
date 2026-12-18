@@ -7,6 +7,7 @@ const __dirname = path.dirname(__filename);
 const dataPath = path.resolve(__dirname, '../src/data/calendarData.json');
 
 const EXPECTED_FACULTY_IDS = ['fcjs', 'faud-arq', 'faud-diseno', 'fi', 'fcs', 'fce', 'fcm'];
+const OFFICIAL_ACRONYMS = new Set(['FCJS', 'FAUD', 'FI', 'FCS', 'FCE', 'FCM']);
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 function assert(condition, message) {
@@ -59,6 +60,11 @@ let totalFacultyEvents = 0;
 for (const expectedId of EXPECTED_FACULTY_IDS) {
   const fac = dataset.faculties.find((f) => f.id === expectedId);
   assert(fac, `Missing required faculty: ${expectedId}`);
+  assert(
+    OFFICIAL_ACRONYMS.has(fac.shortName),
+    `faculty.${fac.id}.shortName must be an official UM acronym, got '${fac.shortName}'`
+  );
+  checkLocalizedText(fac.tabLabel, `faculty.${fac.id}.tabLabel`);
   checkLocalizedText(fac.name, `faculty.${fac.id}.name`);
   if (fac.track) {
     checkLocalizedText(fac.track, `faculty.${fac.id}.track`);

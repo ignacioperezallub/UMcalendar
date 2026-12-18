@@ -1,4 +1,4 @@
-import { Eye, Globe } from 'lucide-react';
+import { Globe } from 'lucide-react';
 import type { Lang } from '../types/calendar';
 import { UI_TEXT } from '../i18n/translations';
 
@@ -17,7 +17,11 @@ export function Header({ lang, semesterLabel, onToggleLang }: HeaderProps) {
         <div className="brand-block">
           <img
             src="/logo-placeholder.svg"
-            alt="UM Intercambistas Logo"
+            alt={
+              lang === 'es'
+                ? 'Logo Universidad de Mendoza Intercambistas'
+                : 'Universidad de Mendoza Exchange Logo'
+            }
             className="brand-logo"
             width={48}
             height={48}
@@ -32,11 +36,6 @@ export function Header({ lang, semesterLabel, onToggleLang }: HeaderProps) {
         </div>
 
         <div className="header-actions">
-          <span className="readonly-badge" title={t.footerReadOnly}>
-            <Eye size={14} aria-hidden="true" />
-            <span>{lang === 'es' ? 'Solo lectura' : 'Read-only'}</span>
-          </span>
-
           <div className="lang-toggle" role="group" aria-label="Language selector">
             <Globe size={14} className="lang-globe" aria-hidden="true" />
             <button

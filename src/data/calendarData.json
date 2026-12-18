@@ -20,6 +20,10 @@
     {
       "id": "fcjs",
       "shortName": "FCJS",
+      "tabLabel": {
+        "es": "Ciencias Jurídicas y Sociales",
+        "en": "Law & Social Sciences"
+      },
       "name": {
         "es": "Facultad de Ciencias Jurídicas y Sociales",
         "en": "School of Law & Social Sciences"
@@ -115,7 +119,11 @@
     },
     {
       "id": "faud-arq",
-      "shortName": "FAUD · Arq.",
+      "shortName": "FAUD",
+      "tabLabel": {
+        "es": "Arquitectura y Urbanismo",
+        "en": "Architecture & Urbanism"
+      },
       "name": {
         "es": "Facultad de Arquitectura, Urbanismo y Diseño",
         "en": "School of Architecture, Urbanism & Design"
@@ -226,7 +234,11 @@
     },
     {
       "id": "faud-diseno",
-      "shortName": "FAUD · Diseño",
+      "shortName": "FAUD",
+      "tabLabel": {
+        "es": "Diseño",
+        "en": "Design"
+      },
       "name": {
         "es": "Facultad de Arquitectura, Urbanismo y Diseño",
         "en": "School of Architecture, Urbanism & Design"
@@ -356,7 +368,11 @@
     },
     {
       "id": "fi",
-      "shortName": "Ingeniería",
+      "shortName": "FI",
+      "tabLabel": {
+        "es": "Ingeniería",
+        "en": "Engineering"
+      },
       "name": {
         "es": "Facultad de Ingeniería",
         "en": "School of Engineering"
@@ -485,7 +501,11 @@
     },
     {
       "id": "fcs",
-      "shortName": "Salud",
+      "shortName": "FCS",
+      "tabLabel": {
+        "es": "Ciencias de la Salud",
+        "en": "Health Sciences"
+      },
       "name": {
         "es": "Facultad de Ciencias de la Salud",
         "en": "School of Health Sciences"
@@ -637,7 +657,11 @@
     },
     {
       "id": "fce",
-      "shortName": "Económicas",
+      "shortName": "FCE",
+      "tabLabel": {
+        "es": "Ciencias Económicas",
+        "en": "Economic Sciences"
+      },
       "name": {
         "es": "Facultad de Ciencias Económicas",
         "en": "School of Economic Sciences"
@@ -737,7 +761,11 @@
     },
     {
       "id": "fcm",
-      "shortName": "Médicas",
+      "shortName": "FCM",
+      "tabLabel": {
+        "es": "Ciencias Médicas",
+        "en": "Medical Sciences"
+      },
       "name": {
         "es": "Facultad de Ciencias Médicas",
         "en": "School of Medical Sciences"

@@ -85,13 +85,17 @@ export function generateIcsContent(
     ? `${faculty.name[lang]} (${faculty.track[lang]})`
     : faculty.name[lang];
 
+  const calendarTitle = faculty.track
+    ? `${faculty.shortName} ${faculty.track[lang]}`
+    : faculty.shortName;
+
   const lines: string[] = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
     'PRODID:-//Universidad de Mendoza//Intercambistas Calendar 2027//ES',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    foldIcsLine(`X-WR-CALNAME:${escapeIcsText(`UM 2027 - ${faculty.shortName}`)}`),
+    foldIcsLine(`X-WR-CALNAME:${escapeIcsText(`UM 2027 - ${calendarTitle}`)}`),
     'X-WR-TIMEZONE:America/Argentina/Mendoza'
   ];
 

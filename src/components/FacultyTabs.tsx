@@ -36,9 +36,7 @@ export function FacultyTabs({
               onClick={() => onSelectFaculty(faculty.id)}
             >
               <span className="faculty-tab-short">{faculty.shortName}</span>
-              {faculty.track && (
-                <span className="faculty-tab-track">{faculty.track[lang]}</span>
-              )}
+              <span className="faculty-tab-track">{faculty.tabLabel[lang]}</span>
             </button>
           );
         })}

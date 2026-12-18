@@ -23,6 +23,7 @@ export interface FacultyEvent {
 export interface Faculty {
   id: string;
   shortName: string;
+  tabLabel: LocalizedText;
   name: LocalizedText;
   track?: LocalizedText;
   accentNote?: LocalizedText;

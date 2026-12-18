@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
-  AlertTriangle,
   CalendarDays,
   Check,
   Download,
@@ -90,7 +89,8 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-  }, [lang]);
+    document.title = t.pageTitle;
+  }, [lang, t.pageTitle]);
 
   const effectiveCategories = useMemo(() => {
     if (examsOnly) {
@@ -208,11 +208,6 @@ export function App() {
       />
 
       <main className="container main-content">
-        <div className="disclaimer-banner" role="note">
-          <AlertTriangle size={18} className="disclaimer-icon" aria-hidden="true" />
-          <p>{dataset.meta.disclaimer[lang]}</p>
-        </div>
-
         <FacultyTabs
           faculties={dataset.faculties}
           selectedId={selectedFaculty.id}
@@ -223,7 +218,9 @@ export function App() {
         <section className="faculty-card" aria-label={selectedFaculty.name[lang]}>
           <div className="faculty-card-top">
             <div className="faculty-heading-group">
-              <h2 className="faculty-full-name">{selectedFaculty.name[lang]}</h2>
+              <h2 className="faculty-full-name">
+                {selectedFaculty.shortName} — {selectedFaculty.name[lang]}
+              </h2>
               {selectedFaculty.track && (
                 <p className="faculty-track-subtitle">{selectedFaculty.track[lang]}</p>
               )}
